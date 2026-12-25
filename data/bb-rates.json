@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:47:06.141Z",
+  "fetchedAt": "2026-12-25T16:48:13.507Z",
   "exchangeRate": {
     "USD_BDT": {
       "date": "24 December, 2026",
@@ -179,12 +179,12 @@
       "ask": 418.13
     },
     "THB": {
-      "bid": 3.68,
-      "ask": 3.68
+      "bid": 3.7,
+      "ask": 3.7
     },
     "MYR": {
-      "bid": 30.05,
-      "ask": 30.05
+      "bid": 30.13,
+      "ask": 30.13
     }
   },
   "moneyMarket": {
